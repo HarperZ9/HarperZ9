@@ -1,11 +1,7 @@
 <!-- markdownlint-disable MD013 MD033 MD041 -->
 
 <a href="https://harperz9.github.io/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/art/hero-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="docs/art/hero-light.svg">
-    <img alt="Zain Dana Harper. Software that checks AI work, shows where replies come from, and makes art from one seed." src="docs/art/hero-light.svg" width="100%">
-  </picture>
+  <img alt="Zain Dana Harper: Unified 5-flagship ecosystem (BuildLang 2.0.0, The Playground, The Flywheel, The Commons, and harperz9.github.io)." src="docs/media/banner-profile.svg" width="100%">
 </a>
 
 <p>
@@ -42,21 +38,27 @@ Knowledge has no owner, so I publish methods, data, and failures openly, includi
 People who admit an honest error should have a way back.
 If I play for any side, it is humanity's.
 
-## Six platforms, one stack
+## Five flagships, one connected ecosystem
 
-The stack pairs a **Super Accelerator** ([BuildLang](https://github.com/HarperZ9/buildlang), `AGPL-3.0-only`: deterministic compiler, effect types, BuildDB, and checked PDFs) with a **Super Solver** ([Flywheel](https://github.com/HarperZ9/flywheel), `FSL-1.1-MIT`: model-neutral gateway, Three-Plate verification, local GPU RLVR forge, and `engine-receipt/1` trails), alongside [The Playground](https://github.com/HarperZ9/superframe) (`FSL-1.1-MIT`: DX12, Vulkan, WebGPU rendering and physical-AI simulation), [CMMNS](https://github.com/HarperZ9/cmmns) (`AGPL-3.0-only`: site-agnostic archival and offline provenance), [Articulate](https://github.com/HarperZ9/articulate) (`FSL-1.1-MIT`: local prose linting), and [harperz9.github.io](https://harperz9.github.io/) (live browser tools, studies, and career suite).
+All active work connects into one deterministic, verifiable 5-flagship organism anchored at [harperz9.github.io](https://harperz9.github.io/) and mapped in [HarperZ9/workspace](https://github.com/HarperZ9/workspace):
+
+<a href="https://harperz9.github.io/">
+  <img alt="Unified 5-Flagship Ecosystem Architecture: BuildLang 2.0.0, The Playground (Superframe), The Flywheel, The Commons (CMMNS), and harperz9.github.io." src="docs/media/ecosystem-plate.svg" width="100%">
+</a>
+
+The ecosystem pairs **BuildLang** ([HarperZ9/buildlang](https://github.com/HarperZ9/buildlang), `buildc 2.0.0`: deterministic compiler, `buildc port` 12-language migration, `Debuild`, `BuildDB`/`BuildQL`, `0`-ULP math, PQC/NTT/LLL kernels, and `superopt-cert/v1`) with **The Playground** ([HarperZ9/superframe](https://github.com/HarperZ9/superframe): C++23 + BuildLang rendering and simulation engine with `40/40` bit-exact `0`-ULP `native/bld/` modules, `RAW` DX12 `v7.0` 4K RILSS 8.5-4K + 48 kHz FDN-8 + GPU trails, and `Low Water` RPG + `N67`), **The Flywheel** ([HarperZ9/flywheel](https://github.com/HarperZ9/flywheel): pure-stdlib MIT `durable_log_rag` at `100%` Recall-at-1, `pqc_security_oracle`, `engine-receipt/1` trails, `28/28` native audit, `26/26` interop wire-check), **The Commons** ([HarperZ9/cmmns](https://github.com/HarperZ9/cmmns): local-first archival and provenance capture + direct multi-site `.mp4`/`.flac`/transcript study pipeline over `178K+` indexed corpus and `19K+` comments), and **[harperz9.github.io](https://harperz9.github.io/)** (front door, live tools, studies, and career suite).
 
 ### 10-Vertical Capabilities and 1-Command Install Matrix
 
 | Vertical | Flagship / Tool | License | 1-Command Start | Live Surface |
 | --- | --- | --- | --- | --- |
-| 1. Compilers & GPU Backends | [BuildLang](https://github.com/HarperZ9/buildlang) (`buildc` v1.15.0) | `AGPL-3.0-only` | `cargo install buildlang` | [buildlang.html](https://harperz9.github.io/buildlang.html) |
-| 2. AI Gateway, Eval & Receipts | [Flywheel](https://github.com/HarperZ9/flywheel) (v2.0.0) | `FSL-1.1-MIT` | `pip install flywheel-verify` | [flywheel.html](https://harperz9.github.io/flywheel.html) |
-| 3. Local GPU RLVR Model Forge | [Flywheel](https://github.com/HarperZ9/flywheel) + [Plexus](https://github.com/HarperZ9/plexus) | `FSL-1.1-MIT` | `flywheel gate` (RTX 4090 / Colab) | [models.html](https://harperz9.github.io/models.html) |
+| 1. Compilers & GPU Backends | [BuildLang](https://github.com/HarperZ9/buildlang) (`buildc` 2.0.0) | `AGPL-3.0-only` | `cargo install buildlang` | [buildlang.html](https://harperz9.github.io/buildlang.html) |
+| 2. AI Gateway, Eval & Receipts | [Flywheel](https://github.com/HarperZ9/flywheel) (v2.1.0) | `MIT` | `pip install flywheel-verify` | [flywheel.html](https://harperz9.github.io/flywheel.html) |
+| 3. Local GPU RLVR Model Forge | [Flywheel](https://github.com/HarperZ9/flywheel) + [Plexus](https://github.com/HarperZ9/plexus) | `MIT` | `flywheel gate` (RTX 4090 / Colab) | [models.html](https://harperz9.github.io/models.html) |
 | 4. Prose Linting & CI Gates | [Articulate](https://github.com/HarperZ9/articulate) (v0.19.1) | `FSL-1.1-MIT` | `pip install articulate-writing` | [tools.html](https://harperz9.github.io/tools.html) |
-| 5. Web & AI Provenance / Archival | [CMMNS](https://github.com/HarperZ9/cmmns) (v3.10.0) | `AGPL-3.0-only` | `curl -fsSL https://raw.githubusercontent.com/HarperZ9/cmmns/main/install.sh \| sh` | [cmmns.html](https://harperz9.github.io/cmmns.html) |
-| 6. DX12, Vulkan, WebGPU & Paint | [The Playground](https://github.com/HarperZ9/superframe) (v0.3.0) | `FSL-1.1-MIT` | `curl -fsSL https://raw.githubusercontent.com/HarperZ9/superframe/main/install.sh \| sh` | [playground/](https://harperz9.github.io/playground/) |
-| 7. Physical-AI, Optics & Audio | [The Playground](https://github.com/HarperZ9/superframe) / [raw-native](https://github.com/HarperZ9/raw-native) | `FSL-1.1-MIT` | `raw_native_cli` + WebGPU studio | [playground/](https://harperz9.github.io/playground/) |
+| 5. Web & AI Provenance / Archival | [CMMNS](https://github.com/HarperZ9/cmmns) (v3.11.0) | `AGPL-3.0-only` | `curl -fsSL https://raw.githubusercontent.com/HarperZ9/cmmns/main/install.sh \| sh` | [cmmns.html](https://harperz9.github.io/cmmns.html) |
+| 6. DX12, Vulkan, WebGPU & Paint | [The Playground](https://github.com/HarperZ9/superframe) (v0.4.0) | `MIT` | `curl -fsSL https://raw.githubusercontent.com/HarperZ9/superframe/main/install.sh \| sh` | [playground/](https://harperz9.github.io/playground/) |
+| 7. Physical-AI, Optics & Audio | [The Playground](https://github.com/HarperZ9/superframe) / [RAW](https://github.com/HarperZ9/raw) | `MIT` | `raw_native_cli` + WebGPU studio | [playground/](https://harperz9.github.io/playground/) |
 | 8. MCP Servers & Agent Grants | [Telos](https://github.com/HarperZ9/telos) / [Accountable Surface](https://github.com/HarperZ9/accountable-surface) | `FSL-1.1-ALv2` / `AGPL-3.0-only` | `npx project-telos-mcp` | [security.html](https://harperz9.github.io/security.html) |
 | 9. Corpus Intake & Repo Atlas | [Gather](https://github.com/HarperZ9/gather) / [Index](https://github.com/HarperZ9/index) / [Canon](https://github.com/HarperZ9/canon) | `AGPL-3.0-only` / `FSL-1.1-MIT` | `pip install gather-engine index-graph` | [tools.html](https://harperz9.github.io/tools.html) |
 | 10. Empirical Research & Audits | [HarperZ9 Studies](https://harperz9.github.io/studies/) (30 studies, 12 nulls) | `CC-BY-4.0` | Offline verification scripts + receipts | [studies/](https://harperz9.github.io/studies/) |
@@ -100,7 +102,7 @@ python -m pip install flywheel-verify
 flywheel gate
 ```
 
-[Flywheel](https://github.com/HarperZ9/flywheel) puts any model behind one local OpenAI-compatible gateway with Rowan routing, default-deny grants (`accountable-surface`), multimodal deconstruction (`gather`), Rust `#![forbid(unsafe_code)]` receipt verification (`emet`), and a single-GPU RTX 4090 / Colab model forge (`plexus`).
+[Flywheel](https://github.com/HarperZ9/flywheel) puts any model behind one local OpenAI-compatible gateway with Rowan routing, pure-stdlib MIT `durable_log_rag` (`N76`/`N82`, `100%` Recall-at-1), defensive `pqc_security_oracle` (`N86`), `28/28` native audit and `26/26` interop wire-check, default-deny grants (`accountable-surface`), multimodal deconstruction (`gather`), Rust `#![forbid(unsafe_code)]` receipt verification (`emet`), and a single-GPU RTX 4090 / Colab model forge (`plexus`).
 `flywheel check-output` compares answer values with the deciding source, and every step lands on a hash-chained ledger recheckable offline with Python's standard library alone.
 
 The one capability comparison on record shows no measured accuracy gain: verified inference scored 9 of 10 against single-shot 8 of 10, and the 95% interval for the difference, -0.236 to +0.420, includes zero. That benchmark is retired because its two arms shared their first attempt. Flywheel is source-available under FSL-1.1-MIT.
@@ -124,7 +126,7 @@ irm https://raw.githubusercontent.com/HarperZ9/cmmns/main/install.ps1 | iex
 curl -fsSL https://raw.githubusercontent.com/HarperZ9/cmmns/main/install.sh | sh
 ```
 
-[CMMNS](https://github.com/HarperZ9/cmmns), spoken "commons", is a site-agnostic browser extension and archival tool for Chrome, Edge, Brave, and Firefox.
+[CMMNS](https://github.com/HarperZ9/cmmns), spoken "commons", is a local-first archival and provenance capture extension plus direct multi-site `.mp4`/`.flac`/transcript study pipeline (`178K+` indexed corpus, `19K+` comments) for Chrome, Edge, Brave, and Firefox.
 It captures any webpage (`cmmns.page/1`, Schema.org, RSS/Atom, JSON data islands) and social threads across nine networks into `daylight.sidecar/1` and manifest JSONL records with provenance checks.
 Install it with the 1-command `SHA256SUMS` script above or the [install guide](https://harperz9.github.io/cmmns/install.html).
 
@@ -136,8 +138,8 @@ irm https://raw.githubusercontent.com/HarperZ9/superframe/main/install.ps1 | iex
 curl -fsSL https://raw.githubusercontent.com/HarperZ9/superframe/main/install.sh | sh
 ```
 
-[The Playground](https://github.com/HarperZ9/superframe) (Superframe) renders a seeded recipe into paint, living type, line drawing, material, sound, and touch, plus a plain-language study for screen readers and a JSON study for software.
-The repository also holds DX12, Vulkan, and WebGPU engines, the C++23 `native/` renderer ([raw-native](https://github.com/HarperZ9/raw-native) and [RAW](https://github.com/HarperZ9/raw)), `games/low-water/`, ITU-R BT.2020/2100 spectral optics, tree biomechanics, and 6-DOF physical-AI simulation.
+[The Playground](https://github.com/HarperZ9/superframe) (Superframe) is a C++23 + BuildLang 2.0.0 rendering and simulation engine (`40/40` bit-exact `0`-ULP `native/bld/` modules verified against C++23) that renders a seeded recipe into paint, living type, line drawing, material, sound, and touch, plus a plain-language study for screen readers and a JSON study for software.
+The repository also holds DX12, Vulkan, and WebGPU engines, the `RAW` DX12 Skyrim/FO4 bridge (`v7.0` 4K RILSS 8.5-4K + 48 kHz FDN-8 + GPU trails), `Low Water` narrative RPG + deterministic civilization/moral-settlement layer (`N67`), ITU-R BT.2020/2100 spectral optics, tree biomechanics, and 6-DOF physical-AI simulation.
 
 ### BuildLang
 
@@ -150,8 +152,9 @@ curl -fsSL https://raw.githubusercontent.com/HarperZ9/buildlang/main/install.sh 
 cargo install buildlang
 ```
 
-[BuildLang](https://github.com/HarperZ9/buildlang) (`buildc` 1.15.0) is a deterministic systems and GPU language whose function types declare side effects (file, network, C FFI).
-It emits native binaries (C, x86-64, RISC-V 64, WebAssembly) and GPU shaders (HLSL, GLSL, WGSL, Apple Metal MSL), ships BuildDB/BuildQL (`qdb`), and includes BuildTeX, which verifies its own PDFs for reading order, embedded fonts, and glyph integrity without TeX or Lean.
+[BuildLang](https://github.com/HarperZ9/buildlang) (`buildc` 2.0.0) is a self-hosted deterministic systems and GPU language whose function types declare side effects (file, network, C FFI).
+It is self-hosted in BuildLang (`selfhost/`, `port/`, `universe/`, `suite/`, `BuildDB`/`BuildQL`, `40/40` `superframe/native/bld/` renderer modules, and `28/28` native workstation auditors, with only a historical Rust bootstrap seed in `compiler/`), and the entire tool ecosystem is actively compiling into native BuildLang 2.0.0.
+It includes `buildc port` 12-language deterministic migration (`18/18` byte-for-byte parity + `14/14` fail-closed refusals), the `Debuild` deterministic decompilation/transpilation pipeline (`N87`), `0`-ULP special functions (`N29`), defensive PQC/NTT/LLL kernels (`N86`), `superopt-cert/v1` e-graph certificates, native binaries and GPU shaders (HLSL, GLSL, WGSL, Apple Metal MSL), BuildDB/BuildQL (`qdb`), and BuildTeX.
 A Metamath proof verifier ships with it; the Lean-replacement checker remains a design.
 
 <details>
@@ -182,7 +185,7 @@ A Metamath proof verifier ships with it; the Lean-replacement checker remains a 
 
 </details>
 
-<sub>Verified 26 November 2026: merged pull requests and release tags on the GitHub API; flywheel-verify and articulate-writing on PyPI; buildlang 1.15.0 on crates.io; fail-closed SHA256SUMS installers across all four code flagships.</sub>
+<sub>Verified 1 December 2026: merged pull requests and release tags on the GitHub API; flywheel-verify and articulate-writing on PyPI; buildlang 2.0.0; 28/28 native audit and 26/26 interop wire-check; fail-closed SHA256SUMS installers across all four code flagships.</sub>
 
 <img alt="" src="docs/art/rule-light.svg#gh-light-mode-only" width="100%"><img alt="" src="docs/art/rule-dark.svg#gh-dark-mode-only" width="100%">
 
