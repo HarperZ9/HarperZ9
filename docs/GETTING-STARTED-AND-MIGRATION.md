@@ -2,35 +2,35 @@
 <!-- markdownlint-disable MD013 -->
 # Sovereign Epistemics Stack: Getting-Started and Cross-Domain Migration Atlas
 
-**Tools Are Philosophy.** Every repository maintained by Zain Dana Harper connects into one local-first, receipt-verified 5-flagship architecture anchored at [harperz9.github.io](https://harperz9.github.io/):
+**Tools Are Philosophy.** Every repository maintained by Zain Dana Harper connects into one local-first, receipt-verified ecosystem anchored at [harperz9.github.io](https://harperz9.github.io/) across five capability families:
 
-1. **[BuildLang (`HarperZ9/buildlang`, `buildc 2.0.0`)](https://github.com/HarperZ9/buildlang):** Self-hosted Zero-C Stage-2 deterministic language, compiler, superoptimizer, source/binary transpiler (`buildc port` + `debuild`), `0`-ULP scientific stdlib, `BuildDB`, and 5-backend GPU shader IR.
-2. **[The Playground (`HarperZ9/superframe` + `HarperZ9/raw`)](https://github.com/HarperZ9/superframe):** C++23 + BuildLang Direct3D 12, Vulkan, and WebGPU rendering, watertight hybrid voxel/polygon geometry, ITU-R BT.2020/2100 spectral optics, Wave 2 physical-model FDTD/Navier DAW, and 6-DOF physical-AI simulation.
-3. **[The Flywheel (`HarperZ9/flywheel`, `v2.1.0`, OSI `MIT`)](https://github.com/HarperZ9/flywheel):** *Models Propose, Oracles Dispose* localhost AI gateway, capability-gated terminal and desktop agent (**Rowan**), `31` consolidated packages, `115/115` Three-Plate Oracle, `durable_log_rag`, `Data Forge`, and `engine-receipt/1` ledger.
-4. **[The Commons (`HarperZ9/cmmns`, `v3.11.0`) + Articulate (`v0.19.1`, OSI `MIT`)](https://github.com/HarperZ9/cmmns):** Local-first browser provenance extension, `40` MIT BuildLang verification kernels, `32` Browser/V8 WASM Bridge V8 modules, RFC 6962 Merkle `cib-verify`, multi-site `.mp4`/`.flac`/transcript study pipeline (`465,147` multimodal records), and zero-dependency local prose linting.
-5. **[harperz9.github.io (`HarperZ9/HarperZ9.github.io`)](https://harperz9.github.io/):** Unified public front door, live browser WebGPU Playground, 30 empirical studies (including 12 published null results), and 36 essays and investigations.
+1. **Systems, OS, Compilers, and Binary Tools:** [BuildLang v2.1.0 (`HarperZ9/buildlang`)](https://github.com/HarperZ9/buildlang) (`0` open language gaps, `117` certified omniverse kernels, `274+` built author ideas, `buildc port`, `Debuild` `N93` and `N95`, `BuildDB` and `BuildQL`), BuildOS (Ring -1 UEFI bare-metal OS), BuildSDK (`N109`), BuildUI 2.0, BuildTex, and the `N112` Universal Content-Addressed AST and Merkle Build Bus.
+2. **Rendering, Physics, Audio, Color, and Games:** [Superframe (The Playground) v2.1.0 (`HarperZ9/superframe`)](https://github.com/HarperZ9/superframe) and [RAW DX12 v7.1.0 (`HarperZ9/raw`)](https://github.com/HarperZ9/raw) (`583/583` runtime checks), *Low Water* (`N67`), Wave 2 Physical-Model DAW and 8-Engine and 34-Engine Studio (`254/254` tests), Multiphysics Liquid-Sand-Cloth-Layer Engine (`N116`), TypeEngine and Dynamic 3D Accession, Distill, BuildColor, Calibrate Pro, Engine Revival, BRender Archival, and Elder ENB.
+3. **Frontier Native Models, Science, Finance, and Hardware:** HyperSym-SDM (`N98` and `N104` pure-CPU sequence model at `1.799` BPB), Rosetta-Iso (`N110`), Quantum 1,024-Qubit Stabilizer and 6D MPS (`N113`), Bio-Cybernetics and Robotics MPC (`N108`), Omnidomain Polymath (`N114`), Corpus Ceiling Harness (`N117`), BuildFinance, BuildOracle, Bio-Research, Crypto-Margins, Verilog RTL and Silicon Synthesis, and WoL-Pi.
+4. **Verification, Writing, Research, and Knowledge Commons (`33+` Standalone Packages):** [The Flywheel v2.2.0 (`HarperZ9/flywheel`, OSI `MIT`)](https://github.com/HarperZ9/flywheel) (`33` standalone packages), [Articulate v0.19.1](https://github.com/HarperZ9/articulate) (`17`-tool register-adaptive writing and STE engine), [Gather v2.6.0](https://github.com/HarperZ9/gather), Crucible, Forum, Mneme, Canon, Plexus, Relay, Index, Learn, Library, Accountable-Surface, Coherence-Membrane, Proof-Surface, Model-Provenance-Validator, Repo-Proof-Index, [The Commons (CMMNS) v3.12.0 (`HarperZ9/cmmns`)](https://github.com/HarperZ9/cmmns) (`1,800/1,800` tests), Daylight (`53,000+` indexed local-first captures), Bulletin, Workspace, and Workstation Native Studio (`23` MCP tools).
+5. **Defensive Security, Anti-Cheat, and Assurance Suite:** Phantom, WARDEN (`59`-module C++ anti-cheat framework, `3,065` tests), Anti-Cheat Sentinel (`N100`), Isomorph, Sofer, Aleph, Array, Seed, and Orca.
 
 ---
 
-## Part 1: 5-Minute User & Developer Quickstart Across All Flagships
+## Part 1: 5-Minute User and Developer Quickstart Across Core Toolchains
 
-Every code flagship ships a fail-closed `SHA256SUMS` one-command installer alongside standard package-manager distributions.
+Every core repository ships a fail-closed `SHA256SUMS` one-command installer alongside standard package-manager distributions.
 
 ### 1. Install the Core Toolchain
 
 **Windows (PowerShell 5.1+):**
 
 ```powershell
-# 1. BuildLang 2.0.0 (buildc + qdb + port + debuild)
+# 1. BuildLang v2.1.0 (buildc + qdb + port + debuild)
 irm https://raw.githubusercontent.com/HarperZ9/buildlang/main/install.ps1 | iex
 
-# 2. The Flywheel 2.1.0 (localhost AI gateway + check-output + gate)
+# 2. The Flywheel v2.2.0 (localhost AI gateway + 33 standalone packages + gate)
 irm https://raw.githubusercontent.com/HarperZ9/flywheel/main/install.ps1 | iex
 
-# 3. The Commons / CMMNS 3.11.0 (MV3 browser extension + cmmns CLI)
+# 3. The Commons / CMMNS v3.12.0 (MV3 browser extension + cmmns CLI)
 irm https://raw.githubusercontent.com/HarperZ9/cmmns/main/install.ps1 | iex
 
-# 4. The Playground / Superframe (renderer + raw_native_cli)
+# 4. The Playground / Superframe v2.1.0 (renderer + raw_native_cli)
 irm https://raw.githubusercontent.com/HarperZ9/superframe/main/install.ps1 | iex
 ```
 
@@ -75,23 +75,23 @@ cmmns provenance verify ./site-dir --origin https://harperz9.github.io/
   [ Primary Web, Code, Media & Sensor Sources ]
                        |
                        v
-  1. CMMNS v3.11 + Gather (Local Intake & RFC 6962 Merkle Provenance)
-     - Captures threads, pages (cmmns.page/1), .mp4/.flac/.vtt (#150..#152)
-     - Transpiles 465,147 multimodal items to typed BuildLang bld_code (N101)
+  1. CMMNS v3.12.0 + Gather v2.6.0 + Daylight (Local Intake & RFC 6962 Merkle Provenance)
+     - Captures threads, pages (cmmns.page/1), .mp4/.flac/.vtt (#150..#152), 53,000+ Daylight items
+     - Transpiles 465,147 multimodal items to typed BuildLang bld_code (N101), 1,800/1,800 tests
                        |
                        v
-  2. BuildLang 2.0.0 (Deterministic Compilation, Proof & Execution Spine)
-     - Self-hosted Zero-C compiler (GAPS=0), superopt-cert/v1, 0-ULP stdlib (N105)
+  2. BuildLang v2.1.0 + BuildOS + BuildSDK (Deterministic Compilation, Proof & Execution Spine)
+     - Self-hosted Zero-C compiler (0 open gaps, 117 omniverse kernels, 274+ built author ideas)
      - Emits native x86-64/ARM64/RISC-V, 5 GPU shader targets (N106), WASM, Verilog RTL
                        |
           +------------+------------+
           |                         |
           v                         v
-  3a. The Playground (Superframe)   3b. The Flywheel v2.1.0 + Plexus
+  3a. Superframe v2.1.0 + RAW v7.1  3b. The Flywheel v2.2.0 (33 packages) + WARDEN
       - 40/40 0-ULP BLD modules         - Localhost gateway (127.0.0.1:8799)
       - 600/600 5-API GPU shaders       - 115/115 Three-Plate Oracle & Lean 4 proofs
-      - N102 2.03M rays/s hybrid core   - durable_log_rag (100% Recall@1) & Data Forge
-      - RAW DX12 v7.0 + Wave 2 DAW      - engine-receipt/1 (8.79 ms write / 21.5 us check)
+      - N102 2.03M rays/s, N116 physics - durable_log_rag (100% Recall@1) & Data Forge
+      - RAW DX12 v7.1.0 + Wave 2 DAW    - engine-receipt/1 (8.79 ms write / 21.5 us check)
           |                         |
           +------------+------------+
                        |
@@ -129,45 +129,45 @@ When legacy source is unavailable or locked in compiled binaries, `debuild` (`N9
 
 ## Part 4: Cross-Domain Migration Playbooks
 
-### Domain A: Python / NumPy / SQLite / PyTorch / CUDA HPC -> `BuildLang 2.0.0`
+### Domain A: Python, NumPy, SQLite, PyTorch, and CUDA HPC -> `BuildLang v2.1.0`
 
 | Starting Stack | Target in `HarperZ9/buildlang` | Migration Outcome |
 | :-- | :-- | :-- |
-| Python / NumPy / SciPy scripts | `stdlib/domains/` (`N105` `7`-domain stdlib) | **`16.3x` to `155.6x` faster**, `15/15` bit-exact `0`-ULP special functions |
-| SQLite / embedded DuckDB queries | `BuildDB` / `BuildQL` (`qdb`) | **`15.44x` faster** deterministic query execution, `0/500` silent corruptions |
+| Python, NumPy, and SciPy scripts | `stdlib/domains/` (`N105` `7`-domain stdlib) | **`16.3x` to `155.6x` faster**, `15/15` bit-exact `0`-ULP special functions |
+| SQLite and embedded DuckDB queries | `BuildDB` and `BuildQL` (`qdb`) | **`15.44x` faster** deterministic query execution, `0/500` silent corruptions |
 | Native CUDA FP64 HPC kernels | `N97` Fused GPU Ozaki-II RNS-CRT | **`8.29x` faster** and **`120x` more accurate** than RTX 4090 hardware FP64 |
-| Small GPU PyTorch Transformers | `N104` `HyperSym-SDM Pass 4` | **`1.799` BPB** (`67.94%` top-1) in `45.2s` CPU-only (`0 MB` VRAM) vs `3.014` BPB RTX 4090 Transformer |
-| Single-API Slang / DXC / Naga shaders | `N106` Unified Host-GPU Shader IR | **5 backends** (`SPIR-V`, `WGSL`, `HLSL`, `GLSL`, `MSL`), static SSA uniformity + layout proofs, `3.88M` inv/s VM |
-| Raster PNG textures & style references | `N107` `art_into_code` | **`28.80 dB` PSNR** at **`27.42x` compression** as pure procedural BuildLang code |
+| Small GPU PyTorch Transformers | `N98` and `N104` `HyperSym-SDM Pass 4` | **`1.799` BPB** (`67.94%` top-1) in `45.2s` CPU-only (`0 MB` VRAM) vs `3.014` BPB RTX 4090 Transformer |
+| Single-API Slang, DXC, and Naga shaders | `N106` Unified Host-GPU Shader IR | **5 backends** (`SPIR-V`, `WGSL`, `HLSL`, `GLSL`, `MSL`), static SSA uniformity + layout proofs, `3.88M` inv/s VM |
+| Raster PNG textures and style references | `N107` `art_into_code` | **`28.80 dB` PSNR** at **`27.42x` compression** as pure procedural BuildLang code |
 
-### Domain B: Unity / Unreal / ENB / Community Shaders / Heavy DAWs -> `The Playground` (`Superframe` + `RAW DX12`)
+### Domain B: Unity, Unreal, ENB, Community Shaders, and Heavy DAWs -> `Superframe v2.1.0` and `RAW DX12 v7.1.0`
 
-| Starting Stack | Target in `HarperZ9/superframe` & `HarperZ9/raw` | Migration Outcome |
+| Starting Stack | Target in `HarperZ9/superframe` and `HarperZ9/raw` | Migration Outcome |
 | :-- | :-- | :-- |
-| Legacy D3D11/ENB/Community Shaders post-FX | `RAW DX12 v7.0` + Wave 1 `raw-rt9` | **`583/583` runtime checks**, 4K RILSS 8.5-4K upscaling, GPU trails, zero-stutter PSO cache |
-| Leaky polygon CSG / slow voxel marchers | `N102` Watertight Hybrid Voxel+Polygon Core | **`2.03M` rays/s** CPU raycast with **`0` manifold leaks** |
-| High-overdraw foliage & distant LOD meshes | `N99` 8-Strip Octahedral Impostors | **`70.17%` overdraw reduction** with deterministic view interpolation |
-| Unverified C++ shader/math helpers | `native/bld/` + GPU Shader Pack | **`40/40` `0`-ULP** C++23 parity modules + **`600/600`** verified 5-backend GPU shaders |
-| Opaque VST audio chains | Wave 2 Physical-Model FDTD / Navier-Stokes DAW | **`254/254` deterministic audio tests**, 48 kHz FDN-8 reverb, LUFS/true-peak verification |
+| Legacy D3D11, ENB, and Community Shaders post-FX | `RAW DX12 v7.1.0` and Wave 1 `raw-rt9` | **`583/583` runtime checks**, XeSS/DLSS/custom 4K RILSS 8.5-4K upscaling, GPU trails, zero-stutter PSO cache |
+| Leaky polygon CSG and slow voxel marchers | `N102` Watertight Hybrid Voxel and Polygon Core | **`2.03M` rays/s** CPU raycast with **`0` manifold leaks** |
+| High-overdraw foliage and distant LOD meshes | `N99` 8-Strip Octahedral Impostors | **`70.17%` overdraw reduction** with deterministic view interpolation |
+| Unverified C++ shader and math helpers | `native/bld/` and GPU Shader Pack | **`40/40` `0`-ULP** C++23 parity modules + **`600/600`** verified 5-backend GPU shaders |
+| Opaque VST audio chains | Wave 2 Physical-Model FDTD and Navier-Stokes DAW | **`254/254` deterministic audio tests**, 48 kHz FDN-8 reverb, LUFS and true-peak verification |
 
-### Domain C: LangChain / LlamaIndex / OpenRouter / LLM Judges -> `The Flywheel 2.1.0`
+### Domain C: LangChain, LlamaIndex, OpenRouter, and LLM Judges -> `The Flywheel v2.2.0`
 
 See the dedicated [Flywheel Migration and Benchmarks Guide](https://github.com/HarperZ9/flywheel/blob/main/docs/MIGRATION-AND-BENCHMARKS.md):
 
-- **Agent wrappers -> `flywheel code` + `accountable-surface` + `Three-Plate Oracle` (`115/115` recall):** Default-deny `ALLOW | DENY | NEEDS_HUMAN` grants, shell AST capability checks, and `48/48` witnessed harness capabilities (`10` declared by none of `codex`, `cursor`, `claude code`, `hermes`, `omp`).
+- **Agent wrappers -> `flywheel code` + `accountable-surface` + `Three-Plate Oracle` (`115/115` recall):** Default-deny `ALLOW`, `DENY`, or `NEEDS_HUMAN` grants, shell AST capability checks, and `48/48` witnessed harness capabilities (`10` declared by none of `codex`, `cursor`, `claude code`, `hermes`, `omp`).
 - **Lossy chunk RAG (`62.5%` Recall-at-1) -> `durable_log_rag` (`100.0%` Recall-at-1):** Append-only `256`-token SHA-256 blocks in pure Python stdlib (`0` runtime deps).
 - **Hosted proxy routers -> `flywheel up` (`127.0.0.1:8799`):** Local `/v1/chat/completions`, `/v1/responses`, and `/v1/messages` routing at `5.81 ms` median plain overhead (two durable fsync commits included) with OS credential-store keys.
 - **Regex dataset scripts -> `Data Forge` (`283.7k` rows/s):** 6-stage Merkle-sealed synthesis with `> 150x` faster `SIG-058` privacy scanning and `emet` `#![forbid(unsafe_code)]` Rust byte witnesses.
 - **Soft LLM judges -> `flywheel check-output --lean --verify-lean`:** External authority contracts + machine-checked Lean 4 theorems.
 
-### Domain D: Opaque Platform Moderation / Cloud C2PA Silos -> `CMMNS 3.11.0` + `Articulate 0.19.1`
+### Domain D: Opaque Platform Moderation and Cloud C2PA Silos -> `CMMNS v3.12.0` and `Articulate v0.19.1`
 
 See the dedicated [CMMNS Getting-Started and Migration Guide](https://github.com/HarperZ9/cmmns/blob/main/docs/GETTING-STARTED-AND-MIGRATION.md):
 
-- **Engagement-ranked threads -> Local `CMMNS` MV3 Evidence Window:** 95% thread skew intervals, `19,000` ClaimReview fact-checks (`319` outlets), Wikidata site ownership, and held-out precision reporting with zero browsing telemetry.
-- **Cloud C2PA vendor APIs -> Offline RFC 6962 `cib-verify`:** `O(N log N)` Merkle trees (`28/28` inclusion and consistency proofs) + fail-closed PII firewall + `32` Browser/V8 WASM Bridge V8 modules (`0` npm deps).
-- **Manual media folders -> `#150..#152` Study Pipeline + `N101`:** Direct multi-site `.mp4`/`.flac`/`.vtt` intake (refusing DRM/paywalls/CAPTCHAs) into `465,147` SHA-256-sealed `bld_code` study records.
-- **Cloud grammar checkers & black-box AI detectors -> `Articulate`:** Local zero-dependency register gates (`pip install articulate-writing`).
+- **Engagement-ranked threads -> Local `CMMNS` MV3 Evidence Window:** 95% thread skew intervals, `19,000` ClaimReview fact-checks (`319` outlets), Wikidata site ownership, `1,800/1,800` tests, and held-out precision reporting with zero browsing telemetry.
+- **Cloud C2PA vendor APIs -> Offline RFC 6962 `cib-verify`:** `O(N log N)` Merkle trees (`28/28` inclusion and consistency proofs) + fail-closed PII firewall + `32` Browser and V8 WASM Bridge V8 modules (`0` npm deps).
+- **Manual media folders -> `#150..#152` Study Pipeline + `Daylight` + `N101`:** Direct multi-site `.mp4`, `.flac`, and `.vtt` intake (refusing DRM, paywalls, and CAPTCHAs) across `53,000+` Daylight captures and `465,147` SHA-256-sealed `bld_code` study records.
+- **Cloud grammar checkers and black-box AI detectors -> `Articulate`:** Local zero-dependency `17`-tool register gates (`pip install articulate-writing`).
 
 ---
 
@@ -182,10 +182,10 @@ Rigorous measurement requires keeping negative and null outcomes in the denomina
 
 ---
 
-## Part 6: Direct Links to Flagship Guides
+## Part 6: Direct Links to Ecosystem Guides
 
-- **BuildLang:** [HarperZ9/buildlang](https://github.com/HarperZ9/buildlang) (`docs/GETTING-STARTED.md`, `docs/MIGRATION-AND-TRANSPILER-GUIDE.md`)
-- **The Playground (Superframe):** [HarperZ9/superframe](https://github.com/HarperZ9/superframe) & [Live WebGPU Studio](https://harperz9.github.io/playground/)
-- **The Flywheel:** [Getting Started](https://github.com/HarperZ9/flywheel/blob/main/docs/GETTING-STARTED.md) & [Migration and Benchmarks](https://github.com/HarperZ9/flywheel/blob/main/docs/MIGRATION-AND-BENCHMARKS.md)
-- **The Commons (CMMNS):** [Getting Started and Migration](https://github.com/HarperZ9/cmmns/blob/main/docs/GETTING-STARTED-AND-MIGRATION.md) & [Install Guide](https://harperz9.github.io/cmmns/install.html)
-- **Publications & Studies:** [Publications](https://harperz9.github.io/publications.html) & [30 Empirical Studies](https://harperz9.github.io/studies/)
+- **BuildLang v2.1.0, BuildOS, BuildSDK, and Debuild:** [HarperZ9/buildlang](https://github.com/HarperZ9/buildlang) (`docs/GETTING-STARTED.md`, `docs/MIGRATION-AND-TRANSPILER-GUIDE.md`)
+- **Superframe v2.1.0, RAW DX12 v7.1.0, Low Water, and Wave 2 DAW:** [HarperZ9/superframe](https://github.com/HarperZ9/superframe) and [Live WebGPU Studio](https://harperz9.github.io/playground/)
+- **The Flywheel v2.2.0 (33 packages) and Articulate v0.19.1:** [Getting Started](https://github.com/HarperZ9/flywheel/blob/main/docs/GETTING-STARTED.md) and [Migration and Benchmarks](https://github.com/HarperZ9/flywheel/blob/main/docs/MIGRATION-AND-BENCHMARKS.md)
+- **The Commons (CMMNS v3.12.0) and Daylight:** [Getting Started and Migration](https://github.com/HarperZ9/cmmns/blob/main/docs/GETTING-STARTED-AND-MIGRATION.md) and [Install Guide](https://harperz9.github.io/cmmns/install.html)
+- **Publications, Studies, and Security Suite:** [Publications](https://harperz9.github.io/publications.html), [30 Empirical Studies](https://harperz9.github.io/studies/), and [Security](https://harperz9.github.io/security.html)

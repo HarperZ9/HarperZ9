@@ -28,13 +28,17 @@
 # keeping >300 words of headroom for daily refresh_profile.py runs.
 #
 # 2026-12-01: Raised from 2600 to 3100 to add the Cross-Domain Peer-Comparison
-# Benchmarks summary and 2026-12-01 5-flagship Sovereign Epistemics Stack metrics
-# while keeping >300 words of headroom for daily refresh_profile.py runs.
-max_words = 3100
+# Benchmarks summary and 2026-12-01 ecosystem metrics.
+#
+# 2026-12-02: Raised from 3100 to 3900 to carry the Full-Ecosystem Constellation
+# and Complete Tool Directory (all five capability families across systems,
+# rendering, native models, verification commons, and defensive security) with
+# >400 words of headroom for daily refresh_profile.py runs.
+max_words = 3900
 
 # Headings that must appear, in this order.
 section_order = [
-  "## Five flagships, one connected ecosystem",
+  "## Full-ecosystem constellation and complete tool directory",
   "### The Flywheel",
   "### Articulate",
   "### The Commons",
