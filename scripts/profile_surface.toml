@@ -26,7 +26,11 @@
 # 2026-11-26 (Wave 32A): Raised from 2100 to 2600 to add the 10-Vertical
 # Capabilities & 1-Command Install Matrix and Wave 25-31 merged PR proofs while
 # keeping >300 words of headroom for daily refresh_profile.py runs.
-max_words = 2600
+#
+# 2026-12-01: Raised from 2600 to 3100 to add the Cross-Domain Peer-Comparison
+# Benchmarks summary and 2026-12-01 5-flagship Sovereign Epistemics Stack metrics
+# while keeping >300 words of headroom for daily refresh_profile.py runs.
+max_words = 3100
 
 # Headings that must appear, in this order.
 section_order = [
@@ -56,7 +60,7 @@ required_terms = [
   "no professional",
   "no pilot or engagement with any lab has begun",
   "Verified",
-  "source-available under FSL-1.1-MIT",
+  "licensed under the OSI-approved MIT License",
   "no measured accuracy gain",
   "https://harperz9.github.io/who-knew-first.html",
   "https://harperz9.github.io/who-knew-first-series.html",

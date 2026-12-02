@@ -21,6 +21,7 @@ Since September 2026 I have worked as a sole proprietor from Kent, Washington, b
 I am looking for roles and collaborations in AI evaluation, deterministic compilers, developer tooling, rendering engines, and open science.
 
 [Site](https://harperz9.github.io/) ·
+[Getting Started & Migration Atlas](https://github.com/HarperZ9/HarperZ9/blob/main/docs/GETTING-STARTED-AND-MIGRATION.md) ·
 [Playground](https://harperz9.github.io/playground/) ·
 [Models](https://harperz9.github.io/models.html) ·
 [Tools](https://harperz9.github.io/tools.html) ·
@@ -34,19 +35,20 @@ I am looking for roles and collaborations in AI evaluation, deterministic compil
 
 ## What I stand for
 
-Knowledge has no owner, so I publish methods, data, and failures openly, including 12 honest null results across 30 empirical studies.
+Tools carry philosophy: nothing self-warrants, checking must cost less than lying, and the shared civic commons belongs to everyone.
+Knowledge has no owner, so I publish methods, primary records, benchmarks, and failures openly, including 12 honest null results across 30 empirical studies.
 People who admit an honest error should have a way back.
 If I play for any side, it is humanity's.
 
 ## Five flagships, one connected ecosystem
 
-All active work connects into one deterministic, verifiable 5-flagship organism anchored at [harperz9.github.io](https://harperz9.github.io/) and mapped in [HarperZ9/workspace](https://github.com/HarperZ9/workspace):
+All active work connects into one deterministic, verifiable 5-flagship Sovereign Epistemics Stack anchored at [harperz9.github.io](https://harperz9.github.io/), mapped in [HarperZ9/workspace](https://github.com/HarperZ9/workspace), and walked step by step in the [Getting-Started and Cross-Domain Migration Atlas](https://github.com/HarperZ9/HarperZ9/blob/main/docs/GETTING-STARTED-AND-MIGRATION.md):
 
 <a href="https://harperz9.github.io/">
   <img alt="Engine-rendered 5-Flagship Exhibit: BuildLang 2.0.0, The Playground (Superframe), The Flywheel, The Commons (CMMNS), and harperz9.github.io." src="docs/media/ecosystem-showcase.png" width="100%">
 </a>
 
-The ecosystem pairs **BuildLang** ([HarperZ9/buildlang](https://github.com/HarperZ9/buildlang), `buildc 2.0.0` self-hosted, `GAPS=0`: `N88` Daybreak MCP, `N89`/`N98` `HyperSym-SDM` at `2.658` BPB beating an RTX 4090 Transformer, `N90` Ring -1/0, `N91` Math-Physics, `N97` Fused GPU Ozaki-II at `8.29x` over RTX 4090 FP64, `N93`/`N95` `Debuild` at `192K funcs/s`, `N99` 8-Strip Octahedral Impostors with `70.17%` overdraw collapse, `BuildDB`/`BuildQL`, `0`-ULP math, and `superopt-cert/v1`) with **The Playground** ([HarperZ9/superframe](https://github.com/HarperZ9/superframe): C++23 + BuildLang rendering, simulation, and Wave 2 DAW engine with `40/40` bit-exact `0`-ULP `native/bld/` modules, `raw-rt9` Wave 1 / `RAW` DX12 `v7.0` 4K RILSS 8.5-4K + 48 kHz FDN-8 + GPU trails, and `Low Water` RPG + `N67`), **The Flywheel** ([HarperZ9/flywheel](https://github.com/HarperZ9/flywheel): pure-stdlib MIT `durable_log_rag` at `100%` Recall-at-1, `pqc_security_oracle`, `N88` Daybreak MCP, `engine-receipt/1` trails, `28/28` native audit, `26/26` interop wire-check), **The Commons** ([HarperZ9/cmmns](https://github.com/HarperZ9/cmmns): local-first archival and provenance capture + direct multi-site `.mp4`/`.flac`/transcript study pipeline over `178K+` indexed corpus and `19K+` comments), and **[harperz9.github.io](https://harperz9.github.io/)** (front door, live tools, studies, and career suite).
+The stack pairs **BuildLang** ([HarperZ9/buildlang](https://github.com/HarperZ9/buildlang), `buildc 2.0.0` self-hosted Zero-C Stage-2 compiler, `GAPS=0`: `N104` `HyperSym-SDM` at `1.799` BPB CPU-only beating a `3.28M`-param RTX 4090 Transformer at `3.014` BPB, `N97` Fused GPU Ozaki-II `8.29x` faster and `120x` more accurate than native RTX 4090 FP64, `N105` `7`-domain stdlib at `15.44x` over SQLite and `155.6x` over Python, `N106` 5-backend Unified Shader IR at `3.88M` inv/s, `N93`/`N95` `Debuild` binary lifter at `192,797` funcs/s, `N100` Anti-Cheat at `83.8M` ticks/s, `N101` `465,147` multimodal `bld_code` records, `N107` Art-into-Code at `28.80 dB` PSNR and `27.42x` compression, and `superopt-cert/v1`) with **The Playground** ([HarperZ9/superframe](https://github.com/HarperZ9/superframe): C++23 + BuildLang rendering, simulation, and Wave 2 physical-model DAW engine with `40/40` `0`-ULP `native/bld/` modules, `600/600` 5-backend GPU shaders, `N102` watertight Hybrid Voxel+Polygon core at `2.03M` rays/s, `N99` Octahedral Impostors cutting overdraw `70.17%`, `raw-rt9` Wave 1 `583/583` checks / `RAW` DX12 `v7.0`, Wave 2 FDTD/Navier DAW `254/254` tests, and `Low Water` RPG + `N67`), **The Flywheel** ([HarperZ9/flywheel](https://github.com/HarperZ9/flywheel), `v2.1.0` OSI `MIT`: `31` consolidated packages, `115/115` Three-Plate Oracle recall, stdlib `durable_log_rag` at `100%` Recall-at-1, `Data Forge` at `283.7k` rows/s Merkle-sealed, `pqc_security_oracle` `N86`, `8.79 ms`/action `engine-receipt/1` trails, `48/48` witnessed capabilities, and Lean 4 `--verify-lean` proofs), **The Commons** ([HarperZ9/cmmns](https://github.com/HarperZ9/cmmns), `v3.11.0`: local-first provenance, `40` MIT BuildLang kernels, `32` Browser/V8 WASM Bridge V8 modules, RFC 6962 `cib-verify` `28/28` Merkle proofs, and `#150..#152` multi-site `.mp4`/`.flac`/transcript study pipeline over `465,147` multimodal records), and **[harperz9.github.io](https://harperz9.github.io/)** (front door, live WebGPU studio, 30 empirical studies, and publications).
 
 ### 10-Vertical Capabilities and 1-Command Install Matrix
 
@@ -55,13 +57,27 @@ The ecosystem pairs **BuildLang** ([HarperZ9/buildlang](https://github.com/Harpe
 | 1. Compilers & GPU Backends | [BuildLang](https://github.com/HarperZ9/buildlang) (`buildc` 2.0.0) | `AGPL-3.0-only` | `cargo install buildlang` | [buildlang.html](https://harperz9.github.io/buildlang.html) |
 | 2. AI Gateway, Eval & Receipts | [Flywheel](https://github.com/HarperZ9/flywheel) (v2.1.0) | `MIT` | `pip install flywheel-verify` | [flywheel.html](https://harperz9.github.io/flywheel.html) |
 | 3. Local GPU RLVR Model Forge | [Flywheel](https://github.com/HarperZ9/flywheel) + [Plexus](https://github.com/HarperZ9/plexus) | `MIT` | `flywheel gate` (RTX 4090 / Colab) | [models.html](https://harperz9.github.io/models.html) |
-| 4. Prose Linting & CI Gates | [Articulate](https://github.com/HarperZ9/articulate) (v0.19.1) | `FSL-1.1-MIT` | `pip install articulate-writing` | [tools.html](https://harperz9.github.io/tools.html) |
-| 5. Web & AI Provenance / Archival | [CMMNS](https://github.com/HarperZ9/cmmns) (v3.11.0) | `AGPL-3.0-only` | `curl -fsSL https://raw.githubusercontent.com/HarperZ9/cmmns/main/install.sh \| sh` | [cmmns.html](https://harperz9.github.io/cmmns.html) |
-| 6. DX12, Vulkan, WebGPU & Paint | [The Playground](https://github.com/HarperZ9/superframe) (v0.4.0) | `MIT` | `curl -fsSL https://raw.githubusercontent.com/HarperZ9/superframe/main/install.sh \| sh` | [playground/](https://harperz9.github.io/playground/) |
+| 4. Prose Linting & CI Gates | [Articulate](https://github.com/HarperZ9/articulate) (v0.19.1) | `MIT` | `pip install articulate-writing` | [tools.html](https://harperz9.github.io/tools.html) |
+| 5. Web & AI Provenance / Archival | [CMMNS](https://github.com/HarperZ9/cmmns) (v3.11.0) | `AGPL-3.0-only` / `MIT` kernels | `curl -fsSL https://raw.githubusercontent.com/HarperZ9/cmmns/main/install.sh \| sh` | [cmmns.html](https://harperz9.github.io/cmmns.html) |
+| 6. DX12, Vulkan, WebGPU & Paint | [The Playground](https://github.com/HarperZ9/superframe) (v2.0+) | `MIT` | `curl -fsSL https://raw.githubusercontent.com/HarperZ9/superframe/main/install.sh \| sh` | [playground/](https://harperz9.github.io/playground/) |
 | 7. Physical-AI, Optics & Audio | [The Playground](https://github.com/HarperZ9/superframe) / [RAW](https://github.com/HarperZ9/raw) | `MIT` | `raw_native_cli` + WebGPU studio | [playground/](https://harperz9.github.io/playground/) |
 | 8. MCP Servers & Agent Grants | [Telos](https://github.com/HarperZ9/telos) / [Accountable Surface](https://github.com/HarperZ9/accountable-surface) | `FSL-1.1-ALv2` / `AGPL-3.0-only` | `npx project-telos-mcp` | [security.html](https://harperz9.github.io/security.html) |
-| 9. Corpus Intake & Repo Atlas | [Gather](https://github.com/HarperZ9/gather) / [Index](https://github.com/HarperZ9/index) / [Canon](https://github.com/HarperZ9/canon) | `AGPL-3.0-only` / `FSL-1.1-MIT` | `pip install gather-engine index-graph` | [tools.html](https://harperz9.github.io/tools.html) |
+| 9. Corpus Intake & Repo Atlas | [Gather](https://github.com/HarperZ9/gather) / [Index](https://github.com/HarperZ9/index) / [Canon](https://github.com/HarperZ9/canon) | `MIT` (`flywheel/packages`) | `pip install gather-engine index-graph` | [tools.html](https://harperz9.github.io/tools.html) |
 | 10. Empirical Research & Audits | [HarperZ9 Studies](https://harperz9.github.io/studies/) (30 studies, 12 nulls) | `CC-BY-4.0` | Offline verification scripts + receipts | [studies/](https://harperz9.github.io/studies/) |
+
+<details>
+<summary><b>Cross-domain peer-comparison benchmarks (1 December 2026)</b></summary>
+
+| Domain | Stack Result | Peer / Baseline | Verified Margin |
+| --- | --- | --- | --- |
+| CPU Sequence Modeling (`N104`) | `HyperSym-SDM` `1.799` BPB (`67.94%` top-1, `45.2s` CPU, `0 MB` VRAM) | `3.28M`-param RTX 4090 GPU Transformer (`3.014` BPB) | **`1.215` BPB better on CPU** |
+| GPU Exact HPC (`N97`) | Fused GPU Ozaki-II RNS-CRT (`buildc` CUDA/SPIR-V) | Native RTX 4090 hardware FP64 | **`8.29x` faster, `120x` more accurate** |
+| Domain Stdlib & Embedded DB (`N105`) | `stdlib/domains/` (`0`-ULP) + `BuildDB` (`qdb`) | Python / NumPy & SQLite | **`16.3x-155.6x` vs Python, `15.44x` vs SQLite** |
+| Binary Lifting & Shader IR (`N93`/`N106`) | `Debuild` (`192,797` funcs/s, `1.43x` lifted speedup) + 5-backend Shader VM (`3.88M` inv/s) | Static single-target decompilers & single-API shader compilers | **`1.43x` faster lifted x86-64, `600/600` shaders** |
+| Accountability, RAG & Corpus (`Flywheel 2.1`) | `115/115` Three-Plate Oracle, `100%` Recall-at-1 `durable_log_rag`, `283.7k` rows/s `Data Forge` (`8.79 ms`/action, `21.5 us` recheck) | Lossy summary RAG (`62.5%` Recall-at-1), regex scrubbers, & `5` agent peers | **`48/48` witnessed (`10` unique), `>150x` scan** |
+| Civic Provenance & WASM (`CMMNS 3.11`) | `40` MIT kernels, `32` V8 WASM modules (`0` deps), RFC 6962 `cib-verify` (`28/28` proofs), `465,147` `bld_code` records | Cloud C2PA silos & unsealed scrapers | **Zero telemetry, `O(N log N)` Merkle** |
+
+</details>
 
 <details>
 <summary><b>Verified engineering proofs (Waves 19 to 31, clickable merged PRs)</b></summary>
@@ -102,10 +118,10 @@ python -m pip install flywheel-verify
 flywheel gate
 ```
 
-[Flywheel](https://github.com/HarperZ9/flywheel) puts any model behind one local OpenAI-compatible gateway with Rowan routing, pure-stdlib MIT `durable_log_rag` (`N76`/`N82`, `100%` Recall-at-1), defensive `pqc_security_oracle` (`N86`), `28/28` native audit and `26/26` interop wire-check, default-deny grants (`accountable-surface`), multimodal deconstruction (`gather`), Rust `#![forbid(unsafe_code)]` receipt verification (`emet`), and a single-GPU RTX 4090 / Colab model forge (`plexus`).
-`flywheel check-output` compares answer values with the deciding source, and every step lands on a hash-chained ledger recheckable offline with Python's standard library alone.
+[Flywheel](https://github.com/HarperZ9/flywheel) (`v2.1.0`, *Models Propose, Oracles Dispose*) puts any hosted or local model behind one localhost OpenAI- and Anthropic-compatible gateway (`5.81 ms` median plain overhead) with Rowan routing, `31` consolidated companion packages, the `115/115` Three-Plate Verification Oracle, stdlib `durable_log_rag` (`N76`/`N82`, `100%` Recall-at-1), the 6-stage `Data Forge` (`283.7k` rows/s Merkle-sealed), defensive `pqc_security_oracle` (`N86`), `48/48` witnessed harness capabilities against `5` named peers (`10` capabilities no peer declares), default-deny grants (`accountable-surface`), multimodal deconstruction (`gather`), Rust `#![forbid(unsafe_code)]` byte-witness checks (`emet`), and a single-GPU RTX 4090 / Colab model forge (`plexus`).
+`flywheel check-output` compares answer values with the deciding source, emits optional Lean 4 kernel theorems (`--lean --verify-lean`), and seals every step onto a hash-chained ledger (`8.79 ms` per witnessed action, `21.5 us` offline recheck) verifiable with Python's standard library alone.
 
-The one capability comparison on record shows no measured accuracy gain: verified inference scored 9 of 10 against single-shot 8 of 10, and the 95% interval for the difference, -0.236 to +0.420, includes zero. That benchmark is retired because its two arms shared their first attempt. Flywheel is source-available under FSL-1.1-MIT.
+Published capability comparisons preserve empirical nulls alongside verification metrics: continued pretraining (`paired-replication`) moved general code completion `-3.05` percentage points across `164` tasks (`p = 0.40`), and an earlier capability run shows no measured accuracy gain (verified inference scored 9 of 10 against single-shot 8 of 10, 95% interval -0.236 to +0.420 spanning zero; retired because both arms shared their first attempt). Flywheel is licensed under the OSI-approved MIT License.
 
 ### Articulate
 
@@ -114,9 +130,9 @@ python -m pip install articulate-writing
 articulate check README.md --profile readme --gate
 ```
 
-[Articulate](https://github.com/HarperZ9/articulate) reads a draft locally and names each writing pattern with its line number: stacked hedges, marketing words, contrast framing, and em dashes.
+[Articulate](https://github.com/HarperZ9/articulate) (`v0.19.1`, OSI `MIT`) reads a draft locally with zero runtime dependencies and names each writing pattern with its line number: stacked hedges, marketing words, contrast framing, and em dashes.
 Profiles let `--gate` run in CI or pre-commit hooks with no model, account, or API key.
-Use it to improve prose and leave authorship to other evidence: on 183 texts of known origin it flagged 57 of 75 human texts alongside all 84 AI texts.
+Use it to sharpen prose craft and rely on cryptographic receipts for provenance: on 183 texts of known origin, structural tell counts flagged 57 of 75 human texts alongside all 84 AI texts.
 
 ### The Commons
 
@@ -126,8 +142,8 @@ irm https://raw.githubusercontent.com/HarperZ9/cmmns/main/install.ps1 | iex
 curl -fsSL https://raw.githubusercontent.com/HarperZ9/cmmns/main/install.sh | sh
 ```
 
-[CMMNS](https://github.com/HarperZ9/cmmns), spoken "commons", is a local-first archival and provenance capture extension plus direct multi-site `.mp4`/`.flac`/transcript study pipeline (`178K+` indexed corpus, `19K+` comments) for Chrome, Edge, Brave, and Firefox.
-It captures any webpage (`cmmns.page/1`, Schema.org, RSS/Atom, JSON data islands) and social threads across nine networks into `daylight.sidecar/1` and manifest JSONL records with provenance checks.
+[CMMNS](https://github.com/HarperZ9/cmmns) (`v3.11.0`, spoken "commons") protects the shared civic commons through a local-first archival and provenance browser extension (Chrome, Edge, Brave, Firefox), `40` OSI `MIT` BuildLang verification kernels, `32` zero-dependency Browser/V8 WebAssembly Bridge V8 modules (`600.72 KB`), RFC 6962 `O(N log N)` Merkle `cib-verify` (`28/28` inclusion and consistency proofs + fail-closed PII firewall), and a direct multi-site `.mp4`/`.flac`/transcript study pipeline (`#150..#152`) over a `465,147`-record multimodal corpus (`N101` typed `bld_code` descriptors across `168,862` photos, `5,301` videos, `3,135` audio tracks, and `287,849` documents).
+It captures any webpage (`cmmns.page/1`, Schema.org, RSS/Atom, JSON data islands) and social threads across nine networks into `daylight.sidecar/1` and manifest JSONL records with SHA-256 provenance checks.
 Install it with the 1-command `SHA256SUMS` script above or the [install guide](https://harperz9.github.io/cmmns/install.html).
 
 ### The Playground
@@ -138,8 +154,8 @@ irm https://raw.githubusercontent.com/HarperZ9/superframe/main/install.ps1 | iex
 curl -fsSL https://raw.githubusercontent.com/HarperZ9/superframe/main/install.sh | sh
 ```
 
-[The Playground](https://github.com/HarperZ9/superframe) (Superframe) is a C++23 + BuildLang 2.0.0 rendering and simulation engine (`40/40` bit-exact `0`-ULP `native/bld/` modules verified against C++23) that renders a seeded recipe into paint, living type, line drawing, material, sound, and touch, plus a plain-language study for screen readers and a JSON study for software.
-The repository also holds DX12, Vulkan, and WebGPU engines, the `RAW` DX12 Skyrim/FO4 bridge (`v7.0` 4K RILSS 8.5-4K + 48 kHz FDN-8 + GPU trails), `Low Water` narrative RPG + deterministic civilization/moral-settlement layer (`N67`), ITU-R BT.2020/2100 spectral optics, tree biomechanics, and 6-DOF physical-AI simulation.
+[The Playground](https://github.com/HarperZ9/superframe) (`Superframe 2.0+`, OSI `MIT`) is a C++23 + BuildLang 2.0.0 rendering, physics, and audio engine (`40/40` bit-exact `0`-ULP `native/bld/` modules verified against C++23 and `600/600` 5-backend GPU shaders) that renders a seeded recipe into paint, living type, line drawing, material, sound, and touch, plus a plain-language study for screen readers and a JSON study for software.
+The repository ships Direct3D 12, Vulkan, and WebGPU backends, the `N102` watertight Hybrid Voxel+Polygon core (`2.03M` rays/s, `0` leaks), `N99` Octahedral Impostors (`70.17%` overdraw reduction), the `RAW` DX12 engine (`v7.0` / Wave 1 `raw-rt9` `583/583` runtime checks, 4K RILSS 8.5-4K + 48 kHz FDN-8 + GPU trails), the Wave 2 Physical-Model FDTD/Navier DAW (`254/254` tests), `Low Water` narrative RPG + `N67`, ITU-R BT.2020/2100 spectral optics, tree biomechanics, and 6-DOF physical-AI simulation.
 
 ### BuildLang
 
@@ -152,10 +168,9 @@ curl -fsSL https://raw.githubusercontent.com/HarperZ9/buildlang/main/install.sh 
 cargo install buildlang
 ```
 
-[BuildLang](https://github.com/HarperZ9/buildlang) (`buildc` 2.0.0) is a self-hosted deterministic systems and GPU language whose function types declare side effects (file, network, C FFI).
-It is self-hosted in BuildLang (`selfhost/`, `port/`, `universe/`, `suite/`, `BuildDB`/`BuildQL`, `40/40` `superframe/native/bld/` renderer modules, and `28/28` native workstation auditors, with only a historical Rust bootstrap seed in `compiler/`), and the entire tool ecosystem is actively compiling into native BuildLang 2.0.0.
-It includes `buildc port` 12-language deterministic migration (`18/18` byte-for-byte parity + `14/14` fail-closed refusals), the `Debuild` deterministic decompilation/transpilation pipeline (`N87`), `0`-ULP special functions (`N29`), defensive PQC/NTT/LLL kernels (`N86`), `superopt-cert/v1` e-graph certificates, native binaries and GPU shaders (HLSL, GLSL, WGSL, Apple Metal MSL), BuildDB/BuildQL (`qdb`), and BuildTeX.
-A Metamath proof verifier ships with it; the Lean-replacement checker remains a design.
+[BuildLang](https://github.com/HarperZ9/buildlang) (`buildc` 2.0.0) is a self-hosted Zero-C Stage-2 deterministic systems, scientific, and GPU language (`GAPS=0`, beating `gcc -O3` and `rustc -O3` on native suites) whose function types declare side effects (file, network, C FFI).
+It compiles to native CPU (`x86-64`, `aarch64`, `riscv64`), 5 GPU shader targets (`SPIR-V`, `WGSL`, `HLSL`, `GLSL`, `MSL` via `N106` Unified Host-GPU Shader IR at `3.88M` inv/s), WebAssembly, and Ring -1 Verilog RTL.
+It ships `buildc port` 12-language source migration (`18/18` byte-for-byte parity + `14/14` fail-closed refusals), the `Debuild` binary lifter (`N93`/`N95`, `192,797` funcs/s, `0.556 ms` VM devirtualizer, `1.43x` lifted x86-64 speedup), `N105` `7`-domain `0`-ULP stdlib (`16.3x-155.6x` faster than Python, `BuildDB` `15.44x` faster than SQLite), `N97` Fused GPU Ozaki-II (`8.29x` faster and `120x` more accurate than RTX 4090 FP64), `N104` `HyperSym-SDM` (`1.799` BPB CPU-only), `N107` Art-into-Code (`28.80 dB` PSNR, `27.42x` compression), `superopt-cert/v1` e-graph certificates, a Metamath proof verifier, and BuildTeX.
 
 <details>
 <summary><b>Current release of every tool</b> (refreshed daily from GitHub)</summary>
