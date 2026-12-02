@@ -1,7 +1,7 @@
 <!-- markdownlint-disable MD013 MD033 MD041 -->
 
 <a href="https://harperz9.github.io/">
-  <img alt="Zain Dana Harper: Unified 5-flagship ecosystem (BuildLang 2.0.0, The Playground, The Flywheel, The Commons, and harperz9.github.io)." src="docs/media/banner-profile.svg" width="100%">
+  <img alt="Zain Dana Harper: Unified 5-flagship ecosystem (BuildLang 2.0.0, The Playground, The Flywheel, The Commons, and harperz9.github.io)." src="docs/media/banner-profile.png" width="100%">
 </a>
 
 <p>
@@ -43,10 +43,10 @@ If I play for any side, it is humanity's.
 All active work connects into one deterministic, verifiable 5-flagship organism anchored at [harperz9.github.io](https://harperz9.github.io/) and mapped in [HarperZ9/workspace](https://github.com/HarperZ9/workspace):
 
 <a href="https://harperz9.github.io/">
-  <img alt="Unified 5-Flagship Ecosystem Architecture: BuildLang 2.0.0, The Playground (Superframe), The Flywheel, The Commons (CMMNS), and harperz9.github.io." src="docs/media/ecosystem-plate.svg" width="100%">
+  <img alt="Engine-rendered 5-Flagship Exhibit: BuildLang 2.0.0, The Playground (Superframe), The Flywheel, The Commons (CMMNS), and harperz9.github.io." src="docs/media/ecosystem-showcase.png" width="100%">
 </a>
 
-The ecosystem pairs **BuildLang** ([HarperZ9/buildlang](https://github.com/HarperZ9/buildlang), `buildc 2.0.0`: deterministic compiler, `buildc port` 12-language migration, `Debuild`, `BuildDB`/`BuildQL`, `0`-ULP math, PQC/NTT/LLL kernels, and `superopt-cert/v1`) with **The Playground** ([HarperZ9/superframe](https://github.com/HarperZ9/superframe): C++23 + BuildLang rendering and simulation engine with `40/40` bit-exact `0`-ULP `native/bld/` modules, `RAW` DX12 `v7.0` 4K RILSS 8.5-4K + 48 kHz FDN-8 + GPU trails, and `Low Water` RPG + `N67`), **The Flywheel** ([HarperZ9/flywheel](https://github.com/HarperZ9/flywheel): pure-stdlib MIT `durable_log_rag` at `100%` Recall-at-1, `pqc_security_oracle`, `engine-receipt/1` trails, `28/28` native audit, `26/26` interop wire-check), **The Commons** ([HarperZ9/cmmns](https://github.com/HarperZ9/cmmns): local-first archival and provenance capture + direct multi-site `.mp4`/`.flac`/transcript study pipeline over `178K+` indexed corpus and `19K+` comments), and **[harperz9.github.io](https://harperz9.github.io/)** (front door, live tools, studies, and career suite).
+The ecosystem pairs **BuildLang** ([HarperZ9/buildlang](https://github.com/HarperZ9/buildlang), `buildc 2.0.0` self-hosted, `GAPS=0`: `N88` Daybreak MCP, `N89`/`N98` `HyperSym-SDM` at `2.658` BPB beating an RTX 4090 Transformer, `N90` Ring -1/0, `N91` Math-Physics, `N97` Fused GPU Ozaki-II at `8.29x` over RTX 4090 FP64, `N93`/`N95` `Debuild` at `192K funcs/s`, `N99` 8-Strip Octahedral Impostors with `70.17%` overdraw collapse, `BuildDB`/`BuildQL`, `0`-ULP math, and `superopt-cert/v1`) with **The Playground** ([HarperZ9/superframe](https://github.com/HarperZ9/superframe): C++23 + BuildLang rendering, simulation, and Wave 2 DAW engine with `40/40` bit-exact `0`-ULP `native/bld/` modules, `raw-rt9` Wave 1 / `RAW` DX12 `v7.0` 4K RILSS 8.5-4K + 48 kHz FDN-8 + GPU trails, and `Low Water` RPG + `N67`), **The Flywheel** ([HarperZ9/flywheel](https://github.com/HarperZ9/flywheel): pure-stdlib MIT `durable_log_rag` at `100%` Recall-at-1, `pqc_security_oracle`, `N88` Daybreak MCP, `engine-receipt/1` trails, `28/28` native audit, `26/26` interop wire-check), **The Commons** ([HarperZ9/cmmns](https://github.com/HarperZ9/cmmns): local-first archival and provenance capture + direct multi-site `.mp4`/`.flac`/transcript study pipeline over `178K+` indexed corpus and `19K+` comments), and **[harperz9.github.io](https://harperz9.github.io/)** (front door, live tools, studies, and career suite).
 
 ### 10-Vertical Capabilities and 1-Command Install Matrix
 
