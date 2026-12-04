@@ -179,7 +179,7 @@ It ships `buildc port` 12-language source migration (`18/18` byte-for-byte parit
 | [CMMNS](https://github.com/HarperZ9/cmmns) | Browser extension that shows where social media replies come from | [v3.13.0](https://github.com/HarperZ9/cmmns/releases/tag/v3.13.0) |
 | [The Playground](https://github.com/HarperZ9/superframe) | Renders a described piece from one seed in every medium | [v2.2.0](https://github.com/HarperZ9/superframe/releases/tag/v2.2.0) |
 | [raw-native](https://github.com/HarperZ9/raw-native) | C++23 renderer that measures a fast effect against its reference | [v0.8.0](https://github.com/HarperZ9/raw-native/releases/tag/v0.8.0) |
-| [BuildLang](https://github.com/HarperZ9/buildlang) | Compiled language whose function types list their side effects | [v2.2.0](https://github.com/HarperZ9/buildlang/releases/tag/v2.2.0) |
+| [BuildLang](https://github.com/HarperZ9/buildlang) | Compiled language whose function types list their side effects | [v2.4.0](https://github.com/HarperZ9/buildlang/releases/tag/v2.4.0) |
 | [Telos](https://github.com/HarperZ9/telos) | MCP server and CLI: web reading, CI triage, browser control you grant | [v0.9.0](https://github.com/HarperZ9/telos/releases/tag/v0.9.0) |
 | [Accountable Surface](https://github.com/HarperZ9/accountable-surface) | Lets an agent act only within grants you write | [v0.3.1](https://github.com/HarperZ9/accountable-surface/releases/tag/v0.3.1) |
 | [Forum](https://github.com/HarperZ9/forum) | Coordinates agent teams with a replayable ledger | [v1.17.0](https://github.com/HarperZ9/forum/releases/tag/v1.17.0) |
