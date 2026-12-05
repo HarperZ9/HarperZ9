@@ -17,7 +17,7 @@
   <a href="https://harperz9.github.io/publications.html"><img alt="Latest writing" src="docs/art/badge-writing.svg"></a>
 </p>
 
-I am Zain Dana Harper, a sole proprietor in Kent, Washington building deterministic compilers, verifiable local AI models, and real-time rendering engines.
+I am Zain Dana Harper, a sole proprietor in Kent, Washington building deterministic compilers, verifiable local AI models, and real-time rendering engines across 168 public repositories (215 total).
 I came to software after eleven years in Pacific Northwest production arboriculture and thirteen years of self-taught programming.
 Every benchmark and study ships with offline replay scripts, planted failing controls, and public null results (12 honest nulls across 30 empirical studies and 13 Zenodo DOIs).
 
